@@ -140,6 +140,10 @@
     @media(max-width:480px){.gallery{grid-template-columns:1fr}.credits-card .cast-list{grid-template-columns:1fr}.lightbox{padding:12px}.lightbox img{max-height:calc(100dvh - 110px)}.lightbox .previous,.lightbox .next{width:34px;height:48px}.lightbox .close{right:12px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button,.gallery a,.gallery img,.gallery a:after{transition:none}}
   
+    .trailer-section{scroll-margin-top:78px}
+    .trailer-section .teaser-card h2{color:#fff;font-size:clamp(32px,5vw,46px);margin:0 0 8px}
+    .trailer-offer{display:flex;align-items:center;flex-wrap:wrap;gap:12px 20px;margin-top:18px}
+    .trailer-offer p{margin:0;color:var(--muted);font-size:15px}
   .composer-feature{margin-top:32px;padding:24px 0 24px 24px;border-left:3px solid var(--gold)}.composer-feature h3{margin:8px 0;font-size:clamp(30px,5vw,46px);line-height:1.2;color:var(--ink)}.composer-feature p:last-child{margin:10px 0 0;font-size:18px;color:var(--gold)}</style>
 <link rel="icon" type="image/webp" sizes="640x640" href="/favicon.webp?v=20261027">
 </head>
@@ -167,9 +171,19 @@
         <p class="hero-credit">Film Krzysztofa Przekopa · W roli tytułowej Zuzanna Wasilczyk</p>
         <div class="actions">
           <a class="button vod-cta" href="https://www.milosna.com/zakup.html?film=gola-zoska"><span class="play-icon" aria-hidden="true">▶</span> Obejrzyj na Miłosna.com</a>
-          <a class="button secondary" href="#zwiastun">Zobacz teaser</a>
+          <a class="button secondary" href="#zwiastun">Zobacz zwiastun</a>
         </div>
         <p class="hero-offer"><strong>19,90 zł</strong> · 48 godzin dostępu · Bez abonamentu</p>
+      </div>
+    </section>
+
+    <section class="section trailer-section" id="zwiastun" aria-label="Zwiastun i dostęp do filmu">
+      <div class="wrap">
+        <a class="card teaser-card" href="https://polaugust-my.sharepoint.com/:v:/g/personal/admin_polaugust_onmicrosoft_com/IQDYnq0gJA4tSZ6W5-RTKJGvAYXV84HxDBdEcK3g5WpeyS8?e=UJmCr1" target="_blank" rel="noopener noreferrer" aria-label="Obejrzyj zwiastun filmu Goła Zośka 1812 w nowej karcie"><div><h2>Zwiastun</h2><p>Pierwsze spojrzenie na film „Goła Zośka 1812”.</p><span class="watch">Obejrzyj zwiastun ↗</span></div><span class="play" aria-hidden="true">▶</span></a>
+        <div class="trailer-offer">
+          <a class="button vod-cta" href="https://www.milosna.com/zakup.html?film=gola-zoska">Obejrzyj cały film za 19,90 zł</a>
+          <p>48 godzin dostępu · Bez abonamentu</p>
+        </div>
       </div>
     </section>
 
@@ -192,7 +206,7 @@
           <figure><a href="images/E47A0401.jpg" data-photo target="_blank" rel="noopener" aria-label="Powiększ fotos: Józef"><img src="images/thumb-E47A0401.jpg" alt="Portret Józefa w białej koszuli na tle zachodzącego słońca" width="800" height="534" loading="lazy" decoding="async"><span class="view-photo" aria-hidden="true">Powiększ ↗</span></a><figcaption>Józef</figcaption></figure>
           <figure><a href="images/E47A0498.jpg" data-photo target="_blank" rel="noopener" aria-label="Powiększ fotos: Na polu"><img src="images/thumb-E47A0498.jpg" alt="Zośka i Józef stoją na polu wśród bel siana" width="800" height="534" loading="lazy" decoding="async"><span class="view-photo" aria-hidden="true">Powiększ ↗</span></a><figcaption>Na polu</figcaption></figure>
         </div>
-        <div class="cards" id="zwiastun"><a class="card teaser-card" href="https://polaugust-my.sharepoint.com/:v:/g/personal/admin_polaugust_onmicrosoft_com/IQDYnq0gJA4tSZ6W5-RTKJGvAYXV84HxDBdEcK3g5WpeyS8?e=UJmCr1" target="_blank" rel="noopener noreferrer" aria-label="Obejrzyj teaser filmu Goła Zośka 1812 w nowej karcie"><div><h3>Teaser</h3><p>Pierwsze spojrzenie na film „Goła Zośka 1812”.</p><span class="watch">Obejrzyj teaser ↗</span></div><span class="play" aria-hidden="true">▶</span></a><article class="card credits-card"><div><h3>Obsada i twórcy</h3><p class="credit-label">W roli tytułowej</p><p class="credit-name">Zuzanna Wasilczyk</p><p class="credit-label">Występują</p><ul class="cast-list"><li>Kuba Karpiński</li><li>Grzegorz Stankiewicz</li><li>Adam Gusiatin</li><li>Anetta Kotfis</li></ul><p class="credit-label">Scenariusz i reżyseria</p><p class="credit-name">Krzysztof Przekop</p><p class="credit-label">Muzyka</p><p class="credit-name">Marcin Gałażyn</p></div></article></div>
+        <div class="cards"><article class="card credits-card"><div><h3>Obsada i twórcy</h3><p class="credit-label">W roli tytułowej</p><p class="credit-name">Zuzanna Wasilczyk</p><p class="credit-label">Występują</p><ul class="cast-list"><li>Kuba Karpiński</li><li>Grzegorz Stankiewicz</li><li>Adam Gusiatin</li><li>Anetta Kotfis</li></ul><p class="credit-label">Scenariusz i reżyseria</p><p class="credit-name">Krzysztof Przekop</p><p class="credit-label">Muzyka</p><p class="credit-name">Marcin Gałażyn</p></div></article></div>
       </div>
     </section>
     <section class="premiere" id="premiera" aria-labelledby="premiera-tytul">
@@ -212,6 +226,20 @@
   
 <footer><span>© 2026 Goła Zośka 1812</span><a href="#poczatek">Wróć na początek ↑</a></footer>
   <script>
+    const incoming = new URLSearchParams(location.search);
+    const attributionKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid', 'ttclid'];
+    const attribution = attributionKeys.flatMap(key => {
+      const value = incoming.get(key);
+      return value && value.length <= 255 ? [[key, value]] : [];
+    });
+    if (attribution.length) {
+      for (const link of document.querySelectorAll('a[href^="https://www.milosna.com/zakup.html?film=gola-zoska"]')) {
+        const purchaseUrl = new URL(link.href);
+        for (const [key, value] of attribution) purchaseUrl.searchParams.set(key, value);
+        link.href = purchaseUrl.href;
+      }
+    }
+
     const photos = [...document.querySelectorAll('[data-photo]')];
     const lightbox = document.getElementById('lightbox');
     const largeImage = document.getElementById('lightbox-image');
